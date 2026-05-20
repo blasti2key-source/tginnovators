@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>КП Инноваторы</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <h1>КП «Инноваторы»</h1>
+        <p>Выбери свой идеальный дом</p>
+    </header>
+
+    <main id="app">
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="80">До 100 м²</button>
+            <button class="filter-btn" data-filter="120">От 100 м²</button>
+        </div>
+
+        <div id="catalog" class="catalog">
+            <!-- Catalog items will be injected by app.js -->
+        </div>
+    </main>
+
+    <!-- Modal for House Details -->
+    <div id="house-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img id="modal-img" src="" alt="House Image">
+            <h2 id="modal-title">Название дома</h2>
+            <p class="price" id="modal-price">0 руб.</p>
+            <div class="features">
+                <div class="feature"><span id="modal-area"></span> м²</div>
+                <div class="feature">Участок: <span id="modal-land"></span> сот.</div>
+            </div>
+            <p class="description" id="modal-desc">Описание</p>
+            
+            <div class="calculator">
+                <h3>Ипотека</h3>
+                <label>Первоначальный взнос (руб):</label>
+                <input type="number" id="down-payment" value="1500000" step="100000">
+                <p>Примерный платеж: <strong id="monthly-payment">0</strong> руб/мес</p>
+            </div>
+
+            <button id="book-btn" class="primary-btn">Оставить заявку</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
